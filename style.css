@@ -139,7 +139,7 @@ section:nth-of-type(even) { background: var(--bg-alt); }
 .term h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
 .term ul { margin: 0; padding-left: 1.1rem; font-size: 0.95rem; }
 .term li { margin-bottom: 0.2rem; }
-.term li:has(.grade) { position: relative; padding-right: 2.75rem; }
+.term li.graded { position: relative; padding-right: 2.75rem; }
 .term .grade { position: absolute; right: 0; top: 0; font-weight: 700; }
 
 /* ---------- experience timeline ---------- */
