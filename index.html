@@ -22,7 +22,6 @@
   <div class="inner">
     <a class="brand" href="#top">Ethan Utley</a>
     <a href="#about">Home</a>
-    <a href="#news">News</a>
     <a href="#research">Research</a>
     <a href="#coursework">Coursework</a>
     <a href="#projects">Pet Projects</a>
@@ -50,6 +49,7 @@
       <p class="headline">MS Financial Mathematics, University of Chicago</p>
       <p class="affil">
         University of Chicago<br>
+        Incoming Intern, Dimensional Fund Advisors<br>
         Formerly Deloitte &amp; Protiviti
       </p>
       <div class="social">
@@ -74,8 +74,9 @@
         PD/LGD, mortgage prepayment, and ML-based fraud detection.
       </p>
       <p>
-        This fall he is working with Manteio Capital through a UChicago Project Lab, exploring transformer
-        models on high-frequency futures data. Outside of work he enjoys prediction markets, real estate
+        This fall he worked with Manteio Capital through a UChicago Project Lab, exploring transformer
+        models on high-frequency futures data. In Summer 2027 he will join Dimensional Fund Advisors in
+        Austin, TX as an intern on the investment and strategy research team. Outside of work he enjoys prediction markets, real estate
         and DIY projects, golf, piano, and the NYT crossword.
       </p>
 
@@ -110,36 +111,6 @@
   </div>
 </section>
 
-<!-- ============================ NEWS ============================ -->
-<section id="news">
-  <div class="container split">
-    <h2>News</h2>
-    <div>
-      <div class="news-item">
-        <h3>UChicago Project Lab with Manteio Capital</h3>
-        <div class="meta">Oct 2026</div>
-        <p>Joined a Fall 2026 Project Lab team as a quantitative researcher, working on transformer models for high-frequency futures data.</p>
-      </div>
-      <div class="news-item">
-        <h3>CME Group Trading Challenges</h3>
-        <div class="meta">Jun &ndash; Sep 2026</div>
-        <p>Finished in the top 15%, 13%, 16%, and 15% of participants in four consecutive monthly challenges.
-          <a href="https://github.com/eutley27/Trading-Challenge-Results">Results</a>.</p>
-      </div>
-      <div class="news-item">
-        <h3>Promoted to Manager, Deloitte</h3>
-        <div class="meta">Jun 2026</div>
-        <p>Promoted to AI &amp; Quantitative Modeling Manager.</p>
-      </div>
-      <div class="news-item">
-        <h3>Protiviti Global Python Hackathon</h3>
-        <div class="meta">2024</div>
-        <p>Individual winner of Protiviti's internal global Python hackathon.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============================ RESEARCH ============================ -->
 <section id="research">
   <div class="container split">
@@ -152,6 +123,26 @@
           Exploring transformer-based models on high-frequency CME and Hyperliquid futures data in Python,
           and how they might inform trading strategies across asset classes.
         </p>
+      </div>
+
+      <div class="pub">
+        <div class="meta">Autumn 2026 &middot; Primary contributor, with Shreyas Paranjape, Adam Solar, and Starck Yang</div>
+        <h3>Exploiting the Errors: Improved Volatility Forecasting <span class="badge">Completed</span></h3>
+        <p>
+          A replication and extension of <em>Exploiting the Errors: A Simple Approach for Improved Volatility
+          Forecasting</em> by Tim Bollerslev, Andrew J. Patton, and Rogier Quaedvlieg (<em>Journal of
+          Econometrics</em>, 2016). The methodology and original findings are the authors&rsquo;. A reproducible
+          Python pipeline builds realized variance and realized quarticity from intraday CME Globex futures
+          trades (ES, NQ, ZN, CL, GC), then re-estimates the AR, HAR, and HARQ forecasting models on updated data.
+        </p>
+        <p>
+          Our code reproduces all 696 cells of the authors&rsquo; corrected tables. On the 2010&ndash;2026 sample,
+          however, the paper&rsquo;s results deteriorate: the interaction coefficient keeps its negative sign, but
+          HARQ beats HAR in only 1 of 4 one-day out-of-sample loss comparisons, against 3 of 4 in the corrected
+          tables. The extension adds the lagged VIX variance to HAR and HARQ. It helps mostly at weekly and
+          monthly horizons but worsens one-day QLIKE, so the VIX does not rescue HARQ where HARQ is weakest.
+        </p>
+        <a class="btn" href="https://github.com/adamesolar/bpq_exploiting_errors">Code</a>
       </div>
 
       <div class="pub">
@@ -190,18 +181,21 @@
 <!-- ============================ COURSEWORK ============================ -->
 <section id="coursework">
   <div class="container split">
-    <h2>Coursework</h2>
+    <div class="section-head">
+      <h2>Coursework</h2>
+      <p class="gpa">Standing GPA: 4.00</p>
+    </div>
     <div>
-      <p class="meta">MS in Financial Mathematics, The University of Chicago &middot; current and planned</p>
+      <p class="meta">MS in Financial Mathematics, The University of Chicago &middot; completed and planned</p>
       <div class="terms">
-      <div class="term current">
-        <h3>Autumn 2026 <span class="badge">Current</span></h3>
+      <div class="term">
+        <h3>Autumn 2026 <span class="badge">Completed</span></h3>
         <ul>
-          <li>Probability &amp; Stochastic Processes</li>
-          <li>Options</li>
-          <li>Portfolio &amp; Risk Management</li>
-          <li>Data Pipelines for Quantitative Research</li>
-          <li>Project Lab (Manteio Capital)</li>
+          <li>Probability &amp; Stochastic Processes <span class="grade">A</span></li>
+          <li>Options <span class="grade">A</span></li>
+          <li>Portfolio &amp; Risk Management <span class="grade">A</span></li>
+          <li>Data Pipelines for Quantitative Research <span class="grade">A</span></li>
+          <li>Project Lab (Manteio Capital) <span class="grade">A</span></li>
         </ul>
       </div>
       <div class="term">
@@ -209,8 +203,8 @@
         <ul>
           <li>Time-Series Analysis for Forecasting and Model Building</li>
           <li>Stochastic Calculus</li>
-          <li>Quantitative Trading Strategies</li>
-          <li>Fixed Income / FI Derivatives</li>
+          <li>Fixed Income</li>
+          <li>Fixed Income Derivatives</li>
           <li>Project Lab (TBD)</li>
         </ul>
       </div>
@@ -297,6 +291,15 @@
   <div class="container split">
     <h2>Experience</h2>
     <div class="timeline">
+
+      <div class="job">
+        <h3>Investment &amp; Strategy Research Intern (Incoming)</h3>
+        <div class="org">Dimensional Fund Advisors</div>
+        <div class="meta">Summer 2027 &middot; Austin, TX</div>
+        <ul>
+          <li>Accepted an offer to join the investment and strategy research team.</li>
+        </ul>
+      </div>
 
       <div class="job">
         <h3>Quantitative Researcher, UChicago Project Lab</h3>
